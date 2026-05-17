@@ -1,0 +1,12 @@
+[package]
+name = "BeerLambert"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.102"
+chrono = "0.4.44"
+csv = "1.4.0"
+serde = { version = "1.0.228", features = ["derive"] }
+serialport = "4.9.0"
+tokio = { version = "1.52.3", features = ["rt", "rt-multi-thread", "macros", "sync"] }
